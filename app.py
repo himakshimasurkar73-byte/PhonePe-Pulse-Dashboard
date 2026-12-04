@@ -29,8 +29,7 @@ st.divider()
 # 3. LOAD CLEANED DATA
 # --------------------------------------------------
 
-DATA_DIR = Path(__file__).parent / "cleaned_data"
-
+DATA_DIR = Path(__file__).parent
 
 @st.cache_data
 def load_data():
